@@ -79,9 +79,7 @@ Le workflow GitHub Actions construit et joint cette archive à chaque Release pu
 
 ### Développement et vérification
 
-Le dépôt contient un workflow de validation qui compile les sources Python, lance la découverte de tests avec `unittest` et exécute Bandit.
-
-**Point à corriger dans le dépôt :** aucun dossier `tests/` ni test automatisé n'est présent dans l'arborescence actuelle, alors que le workflow exécute `python -m unittest discover -s tests -v`. Cette étape de CI échouera tant que les tests ne seront pas ajoutés ou que le workflow ne sera pas adapté. Le README ne présente donc pas cette suite comme une suite de tests existante.
+Le dépôt contient un workflow de validation qui compile les sources Python et exécute Bandit.
 
 Le contrôle de compilation peut être lancé localement avec :
 
@@ -168,9 +166,7 @@ The GitHub Actions workflow builds and attaches this archive to every published 
 
 ### Development and validation
 
-The repository includes a validation workflow that compiles Python sources, runs test discovery with `unittest` and executes Bandit.
-
-**Repository issue to address:** the current repository tree contains no `tests/` directory or automated tests, although the workflow runs `python -m unittest discover -s tests -v`. This CI step will fail until tests are added or the workflow is updated. This README therefore does not describe an automated test suite as currently available.
+The repository includes a validation workflow that compiles Python sources and executes Bandit.
 
 Run the Python syntax check locally with:
 
